@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Public installation and GitHub rendering will be verified after the repository is first published.
 - Replaced the two headline examples with a grounded mature-female bitter-love song and a male grassland homecoming production package.
 - Added grassland trigger coverage, Style guidance, regression prompts, and a two-style animated showcase.
+- Verified the documented public Codex install path from a clean temporary repository with a byte-for-byte source comparison.
 
 ## [0.1.0] - 2026-07-19
 

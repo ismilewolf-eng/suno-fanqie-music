@@ -13,7 +13,7 @@
 
 | Agent / 宿主 | 兼容级别 | 当前结论 | 推荐入口 |
 |---|---|---|---|
-| Codex | 原生 Skill，已本地验证 | `SKILL.md`、references、测试集与安装副本一致性已通过 | `npx skills add ismilewolf-eng/suno-fanqie-music` |
+| Codex | 原生 Skill，已本地与公网安装验证 | `SKILL.md`、references、测试集与公网安装副本九个文件逐字节一致 | `npx skills add ismilewolf-eng/suno-fanqie-music` |
 | Claude Code | 插件结构已准备，公网实装待测 | 仓库包含 `.claude-plugin/`；首次公开后仍需实装验收 | Claude plugin marketplace 或标准 Skill 安装器 |
 | 腾讯 WorkBuddy 桌面端 | 原生本地 Skill 包 | 官方支持上传本地技能包，也兼容 OpenClaw 社区技能导入 | 上传 `dist/suno-fanqie-music-workbuddy.zip` |
 | CodeBuddy Code / CLI | 原生 Skill + GitHub 插件市场 | 官方支持 `SKILL.md` 目录与 `.codebuddy-plugin/marketplace.json` | `/plugin marketplace add ismilewolf-eng/suno-fanqie-music` |

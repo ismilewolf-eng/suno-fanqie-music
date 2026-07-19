@@ -72,13 +72,13 @@ npx skills add ismilewolf-eng/suno-fanqie-music
 使用 $suno-fanqie-music，写一首成熟女声苦情歌：相爱多年的人留下钥匙离开，电饭锅还在保温。不要古风意象，默认三栏格式。
 ```
 
-也可以手动复制 `skills/suno-fanqie-music/` 到你的 Agent Skills 目录。仓库采用开放的 Agent Skills 结构；当前版本已在 Codex 本地验证，其他运行时请按其 Skill 安装方式载入。
+也可以手动复制 `skills/suno-fanqie-music/` 到你的 Agent Skills 目录。仓库采用开放的 Agent Skills 结构；当前版本已通过 Codex 本地检查和公网 `npx` 干净安装验证，其他运行时请按其 Skill 安装方式载入。
 
 ## 兼容性与其他 Agent
 
 | 平台 | 当前支持方式 |
 |---|---|
-| Codex | 原生 Skill；已本地验证 |
+| Codex | 原生 Skill；已通过本地与公网干净安装验证 |
 | WorkBuddy 桌面端 | 原生导入本地 Skill 包 |
 | CodeBuddy CLI | 原生 Skill；支持本仓库的 GitHub 插件市场清单 |
 | WorkBuddy 企业版 | 上传包含 `SKILL.md + manifest.yaml` 的 ZIP |

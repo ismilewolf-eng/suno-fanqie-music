@@ -9,20 +9,20 @@
 - [x] Three saved examples and a reproducible showcase are present.
 - [x] Local repository validation passes.
 - [x] WorkBuddy local ZIP builder and CodeBuddy GitHub marketplace metadata are present.
-- [ ] Review the final staged file list before committing.
-- [ ] Create the GitHub repository as `ismilewolf-eng/suno-fanqie-music`.
-- [ ] Push the reviewed initial commit.
+- [x] Review the final staged file list before committing.
+- [x] Create the GitHub repository as `ismilewolf-eng/suno-fanqie-music`.
+- [x] Push the reviewed initial commit.
 
 ## After the repository is public
 
-- [ ] Run `npx skills add ismilewolf-eng/suno-fanqie-music` from a clean temporary directory.
-- [ ] Confirm the installed Skill contains `SKILL.md`, `agents/`, and all five references.
+- [x] Run `npx skills add ismilewolf-eng/suno-fanqie-music` from a clean temporary directory.
+- [x] Confirm the installed Skill contains `SKILL.md`, `agents/`, and all five references; all nine files match the source byte-for-byte.
 - [ ] Open the GitHub README and verify badges, GIF, anchors, relative links, Chinese text, and mobile wrapping.
 - [ ] Confirm the skills.sh badge and listing resolve.
 - [ ] Verify Claude marketplace metadata or document any unsupported field.
 - [ ] Upload `dist/suno-fanqie-music-workbuddy.zip` to WorkBuddy and run one creation prompt.
 - [ ] Add the CodeBuddy marketplace from GitHub and verify plugin installation.
-- [ ] Create release `v0.1.0` with notes explaining why the public/private split exists.
+- [x] Create release `v0.1.0` with notes explaining why the public/private split exists and attach the WorkBuddy ZIP.
 
 ## Two-week回炉
 
