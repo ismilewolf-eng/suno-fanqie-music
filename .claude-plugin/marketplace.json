@@ -1,0 +1,24 @@
+{
+  "name": "suno-fanqie-music",
+  "owner": {
+    "name": "ismilewolf-eng",
+    "url": "https://github.com/ismilewolf-eng"
+  },
+  "metadata": {
+    "description": "Original Chinese songwriting and Suno prompt workflow for Fanqie Music and short-video audiences."
+  },
+  "plugins": [
+    {
+      "name": "suno-fanqie-music",
+      "description": "Write, diagnose, and iterate original Chinese songs with copy-ready Suno Style and lyrics.",
+      "version": "0.1.0",
+      "author": {
+        "name": "ismilewolf-eng",
+        "url": "https://github.com/ismilewolf-eng"
+      },
+      "source": "./",
+      "category": "creative",
+      "homepage": "https://github.com/ismilewolf-eng/suno-fanqie-music"
+    }
+  ]
+}

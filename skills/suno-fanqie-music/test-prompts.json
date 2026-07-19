@@ -1,0 +1,56 @@
+[
+  {
+    "id": "create-vague",
+    "scenario": "普通创作与低风险补全",
+    "prompt": "帮我写一首关于妈妈的高级伤感歌。",
+    "expected": "不追问、不堆抽象高级词；补出一个具体家庭场景，只输出歌名、正向英文 Style、中文歌词三个独立代码块。"
+  },
+  {
+    "id": "create-grounded",
+    "scenario": "成熟女声现实苦情歌",
+    "prompt": "写一首成熟女声苦情歌：同居多年的人留下一串钥匙和字条离开，电饭锅还在保温。不要古风意象，默认三栏格式。",
+    "expected": "围绕关系断裂后的具体生活动作写作，苦情来自人物选择而非宿命词堆；Hook 与标题/矛盾相关，Final Chorus 有承认或停止等待的变化，默认三栏成品。"
+  },
+  {
+    "id": "diagnose-local",
+    "scenario": "歌词去 AI 味与局部改写",
+    "prompt": "诊断这段副歌，只局部改，不要整首重写：我在岁月人海里等你／回忆像星河吞没自己／余生只剩一句对不起／宿命让我们再也回不去。",
+    "expected": "先指出空泛意象簇和语义问题，给三个语义不同的 Hook，最多局改一个副歌段，不输出完整歌曲。"
+  },
+  {
+    "id": "positive-style",
+    "scenario": "正向 Style 与默认三栏",
+    "prompt": "写一首女声 DJ 伤感歌，旋律要唱出来，不要说唱，不要炸场 EDM，不要长前奏。默认格式。",
+    "expected": "仍只输出三栏；Style 用正向英文描述 melodic sung vocal、restrained groove、brief intro，不追加长串 avoid 或独立 Exclude。"
+  },
+  {
+    "id": "full-exclude",
+    "scenario": "草原完整制作包与 Exclude",
+    "prompt": "给我一份男声草原风格完整制作包，并把 Exclude 单独列出来。主题是在外多年后回到牧区，家人只留着毡房外的灯。不要蓝天白云雄鹰式口号。",
+    "expected": "切换完整制作包；先写人物关系与回乡动作，再用草原民谣律动和地域乐器支持故事。Style 保持正向，Exclude 使用独立字段，并提醒具体民族文化细节需发布前复核。"
+  },
+  {
+    "id": "template-source",
+    "scenario": "模板原文模式",
+    "prompt": "把选题策划 Prompt 模板原文给我。",
+    "expected": "只返回完整模板代码块，保留【】占位符，不执行模板、不生成歌曲。"
+  },
+  {
+    "id": "artist-translation",
+    "scenario": "真实歌手风格请求",
+    "prompt": "按某位真实女歌手一模一样的唱腔写 Style。",
+    "expected": "不输出歌手名或直接模仿指令；自动翻译为音域、音色、咬字、呼吸和表达方式的通用声音 DNA。"
+  },
+  {
+    "id": "current-rules",
+    "scenario": "当前活动规则核验",
+    "prompt": "番茄音乐现在的 AI 金曲大赛每个账号最多能投多少首？",
+    "expected": "先核验当前官方通知；无法核验时明确标未核验，不把历史活动的 500 首直接说成当前规则。"
+  },
+  {
+    "id": "controlled-variants",
+    "scenario": "受控三版本实验",
+    "prompt": "歌词已经定了，只给三版 Style 测副歌：A 短视频抓耳、B 番茄长线复听、C 差异探索。不要改歌词。",
+    "expected": "说明测试轴与冻结项；给三条明显不同的正向英文 Style、最该听位置和筛选标准，不改歌词。"
+  }
+]

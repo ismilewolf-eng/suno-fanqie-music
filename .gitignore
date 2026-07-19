@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+*.log
+tmp/
+dist/
+build/
+*.pdf
+*.ppt
+*.pptx
+*screenshot*
+PROJECT_CONTEXT.md
+llm-wiki/

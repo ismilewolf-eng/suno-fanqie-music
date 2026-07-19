@@ -1,0 +1,4 @@
+interface:
+  display_name: "Suno 番茄音乐创作"
+  short_description: "创作、诊断并优化可直接粘贴到 Suno 的中文番茄热歌。"
+  default_prompt: "使用 $suno-fanqie-music，把我的主题写成原创中文歌曲；默认只给歌名、正向英文 Style 和歌词三栏成品，并先过 Hook、人味与可唱性质量门。"
